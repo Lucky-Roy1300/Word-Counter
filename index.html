@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Word Counter App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <div class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path d="M20 6a9.99 9.99 0 0 0-7-3c-5.52 0-10 4.48-10 10a9.99 9.99 0 0 0 3 7"/>
+        <path d="M9 21c0-2 2-4 4-4s4 2 4 4"/>
+      </svg>
+      Word Counter
+    </div>
+
+    
+    <textarea id="text" placeholder="✨ Type or paste your text here..."></textarea>
+
+   
+    <div class="buttons">
+      <button class="clear-btn" id="clearBtn">🧹 Clear</button>
+      <button class="copy-btn" id="copyBtn">📋 Copy</button>
+    </div>
+
+   
+    <div class="results">
+      <div class="card">
+        <h3 id="wordCount">0</h3>
+        <p>Words</p>
+      </div>
+      <div class="card">
+        <h3 id="charCount">0</h3>
+        <p>Characters</p>
+      </div>
+      <div class="card">
+        <h3 id="readTime">0 min</h3>
+        <p>Reading Time</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
